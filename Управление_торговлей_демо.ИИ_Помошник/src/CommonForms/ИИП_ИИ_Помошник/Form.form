@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
+  <title>
+    <key>ru</key>
+    <value>ИИ-Помощник</value>
+  </title>
+  <items xsi:type="form:FormField">
+    <name>Вопрос</name>
+    <id>1</id>
+    <title>
+      <key>ru</key>
+      <value>Ваш вопрос</value>
+    </title>
+    <titleTextColor xsi:type="core:ColorDef">
+      <red>35</red>
+      <green>70</green>
+      <blue>120</blue>
+    </titleTextColor>
+    <titleFont xsi:type="core:FontDef">
+      <faceName>Arial</faceName>
+      <height>11.0</height>
+      <bold>true</bold>
+    </titleFont>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>Вопрос</segments>
+    </dataPath>
+    <titleLocation>Top</titleLocation>
+    <toolTip>
+      <key>ru</key>
+      <value>Введите вопрос, на который должен ответить ИИ-помощник</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>ВопросРасширеннаяПодсказка</name>
+      <id>3</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>ВопросКонтекстноеМеню</name>
+      <id>2</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>InputField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:InputFieldExtInfo">
+      <width>70</width>
+      <height>3</height>
+      <horizontalStretch>true</horizontalStretch>
+      <wrap>true</wrap>
+      <multiLine>true</multiLine>
+      <chooseType>true</chooseType>
+      <typeDomainEnabled>true</typeDomainEnabled>
+      <textEdit>true</textEdit>
+      <backColor xsi:type="core:ColorDef">
+        <red>255</red>
+        <green>255</green>
+        <blue>255</blue>
+      </backColor>
+      <borderColor xsi:type="core:ColorDef">
+        <red>190</red>
+        <green>200</green>
+        <blue>215</blue>
+      </borderColor>
+      <font xsi:type="core:FontDef">
+        <faceName>Arial</faceName>
+        <height>12.0</height>
+      </font>
+      <inputHint>
+        <key>ru</key>
+        <value>Введите ваш вопрос и нажмите «Спросить»</value>
+      </inputHint>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormField">
+    <name>Ответ</name>
+    <id>4</id>
+    <title>
+      <key>ru</key>
+      <value>Ответ ИИ-помощника</value>
+    </title>
+    <titleTextColor xsi:type="core:ColorDef">
+      <red>35</red>
+      <green>70</green>
+      <blue>120</blue>
+    </titleTextColor>
+    <titleFont xsi:type="core:FontDef">
+      <faceName>Arial</faceName>
+      <height>11.0</height>
+      <bold>true</bold>
+    </titleFont>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>Ответ</segments>
+    </dataPath>
+    <titleLocation>Top</titleLocation>
+    <toolTip>
+      <key>ru</key>
+      <value>Здесь появится ответ ИИ-помощника</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>ОтветРасширеннаяПодсказка</name>
+      <id>6</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>ОтветКонтекстноеМеню</name>
+      <id>5</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>InputField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:InputFieldExtInfo">
+      <width>70</width>
+      <height>18</height>
+      <horizontalStretch>true</horizontalStretch>
+      <verticalStretch>true</verticalStretch>
+      <wrap>true</wrap>
+      <multiLine>true</multiLine>
+      <chooseType>true</chooseType>
+      <typeDomainEnabled>true</typeDomainEnabled>
+      <textEdit>true</textEdit>
+      <backColor xsi:type="core:ColorDef">
+        <red>247</red>
+        <green>250</green>
+        <blue>255</blue>
+      </backColor>
+      <borderColor xsi:type="core:ColorDef">
+        <red>190</red>
+        <green>200</green>
+        <blue>215</blue>
+      </borderColor>
+      <font xsi:type="core:FontDef">
+        <faceName>Arial</faceName>
+        <height>12.0</height>
+      </font>
+    </extInfo>
+  </items>
+  <items xsi:type="form:Button">
+    <name>КнопкаСпросить</name>
+    <id>7</id>
+    <title>
+      <key>ru</key>
+      <value>Спросить</value>
+    </title>
+    <titleFont xsi:type="core:FontDef">
+      <faceName>Arial</faceName>
+      <height>12.0</height>
+      <bold>true</bold>
+    </titleFont>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <extendedTooltip>
+      <name>КнопкаСпроситьРасширеннаяПодсказка</name>
+      <id>8</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualButton</type>
+    <commandName>Form.Command.Спросить</commandName>
+    <defaultButton>true</defaultButton>
+    <width>20</width>
+    <height>2</height>
+    <groupHorizontalAlign>Right</groupHorizontalAlign>
+    <placementArea>UserCmds</placementArea>
+    <textColor xsi:type="core:ColorDef">
+      <red>255</red>
+      <green>255</green>
+      <blue>255</blue>
+    </textColor>
+    <backColor xsi:type="core:ColorDef">
+      <red>46</red>
+      <green>113</green>
+      <blue>196</blue>
+    </backColor>
+    <borderColor xsi:type="core:ColorDef">
+      <red>46</red>
+      <green>113</green>
+      <blue>196</blue>
+    </borderColor>
+    <representationInContextMenu>Auto</representationInContextMenu>
+  </items>
+  <autoCommandBar>
+    <name>ФормаКоманднаяПанель</name>
+    <id>-1</id>
+    <horizontalAlign>Left</horizontalAlign>
+    <autoFill>true</autoFill>
+  </autoCommandBar>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>ПриСозданииНаСервере</name>
+  </handlers>
+  <width>1000</width>
+  <height>700</height>
+  <windowOpeningMode>LockOwnerWindow</windowOpeningMode>
+  <enterKeyBehavior>DefaultButton</enterKeyBehavior>
+  <saveWindowSettings>true</saveWindowSettings>
+  <autoUrl>true</autoUrl>
+  <group>Vertical</group>
+  <horizontalSpacing>Single</horizontalSpacing>
+  <verticalSpacing>Single</verticalSpacing>
+  <autoFillCheck>true</autoFillCheck>
+  <allowFormCustomize>true</allowFormCustomize>
+  <enabled>true</enabled>
+  <verticalScroll>UseIfNecessary</verticalScroll>
+  <showTitle>true</showTitle>
+  <showCloseButton>true</showCloseButton>
+  <attributes>
+    <name>Вопрос</name>
+    <title>
+      <key>ru</key>
+      <value>Вопрос</value>
+    </title>
+    <id>1</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>Ответ</name>
+    <title>
+      <key>ru</key>
+      <value>Ответ</value>
+    </title>
+    <id>2</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ДанныеОбъектаФормыВладельца</name>
+    <title>
+      <key>ru</key>
+      <value>Данные объекта формы владельца</value>
+    </title>
+    <id>3</id>
+    <valueType>
+      <types>Arbitrary</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ОжиданиеОтвета</name>
+    <title>
+      <key>ru</key>
+      <value>Ожидание ответа</value>
+    </title>
+    <id>4</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <formCommands>
+    <name>Спросить</name>
+    <title>
+      <key>ru</key>
+      <value>Спросить</value>
+    </title>
+    <id>1</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>Спросить</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <parameters>
+    <name>ДанныеОбъекта</name>
+    <valueType>
+      <types>Arbitrary</types>
+    </valueType>
+  </parameters>
+  <commandInterface>
+    <navigationPanel/>
+    <commandBar/>
+  </commandInterface>
+</form:Form>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="524a1887-81fb-4fd0-9fda-4032ce9328c5">
+  <name>ИИ_Помошник</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИИ Помощник</value>
+  </synonym>
+  <comment>Расширение «ИИ Помощник»: ответы на вопросы по данным формы и конфигурации через GigaChat; работает на конфигурациях с БСП.</comment>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="8e6f11e2-4f5a-4780-8d0d-5e78b7adc605"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="b7fd793d-5883-42e0-b5a4-4cddeb236b23"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="5dbd9477-d80b-4ade-a376-c7ec93854776"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="acfe92ab-cee2-4722-8f68-a635d70708c3"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="d105d578-af61-43ba-8032-81fb9cba1387"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="84a2494c-39f1-4d88-9c7c-58ebdb89cde4"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="794b36e5-d867-4b3a-97f3-c0b68ea22dc1"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>ИИП_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <version>1.0.0.1</version>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
+  <languages uuid="11eff18d-6f62-48bc-bbd4-db3fb8caf40e" extendedConfigurationObject="0663bf5b-bcba-4a40-a862-a0b3baa2d884">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Администрирование</subsystems>
+  <commonModules>CommonModule.ИИП_ИИПомошникКлиент</commonModules>
+  <commonModules>CommonModule.ИИП_ИИПомошникВызовСервера</commonModules>
+  <commonModules>CommonModule.ОтчетыПереопределяемый</commonModules>
+  <commonModules>CommonModule.ПодключаемыеКомандыПереопределяемый</commonModules>
+  <commonModules>CommonModule.ИИП_Настройки</commonModules>
+  <commonCommands>CommonCommand.ИИП_ФормаНастроек</commonCommands>
+  <commonForms>CommonForm.ИИП_ИИ_Помошник</commonForms>
+  <commonForms>CommonForm.ИИП_ФормаНастроек</commonForms>
+</mdclass:Configuration>

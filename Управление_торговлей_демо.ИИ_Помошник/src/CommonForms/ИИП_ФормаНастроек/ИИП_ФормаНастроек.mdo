@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="45c93855-f0bc-47cf-92e4-fc6b2c5f0fc4">
+  <name>ИИП_ФормаНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки ИИ Помощника</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

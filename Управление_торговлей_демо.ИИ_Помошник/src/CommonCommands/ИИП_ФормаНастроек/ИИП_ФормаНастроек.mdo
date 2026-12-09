@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f5286bc-396b-4d5e-8530-99ed80790953">
+  <name>ИИП_ФормаНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки ИИ Помощника</value>
+  </synonym>
+  <group>ActionsPanelTools</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>
